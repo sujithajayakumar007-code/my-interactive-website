@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My interactive website</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>my learning website</h1>
+      <p class="intro">click the topics to learn more</p>
+        <br>
+        <ol>
+       <li><a href="#html">html</li>
+        <li><a href="#css">css</a></li>
+        <li> <a href="#javascript">javascript</a></li>
+         
+         </ol>
+      <div class="container">
+        <h2 id="html">html</h2>
+        <p id="topic1"class="content">
+          HTML (HyperText Markup Language) is the standard markup language used to structure content on the web. It tells web browsers how to organize and display text, images, links, and multimedia using a system of tags.>
+        </p>
+        <img id="image1"
+        src="https://blog.openreplay.com/images/building-a-drawing-application-with-html5-canvas/images/hero.png" alt="img" height="150">
+        <h2 id="css">css</h2>
+        <p id="topic2"class="content">
+          CSS (Cascading Style Sheets) is a stylesheet language used to describe the visual presentation, layout, and styling of a document written in a markup language like HTML or XML.
+        </p>
+         <img id="image2"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRQxA7qKPcNlGNQ0RJyMo6fEJm0mS091DSUZlGHbaYp898hispn_h0nmk&s=10"alt="img"height="200">
+        <h2 id="javascript">javascript</h2>
+        <p id="topic3"class="content">
+           primarily used to add interactivity, logic, and dynamic content to websites. Alongside HTML (structure) and CSS (styling), it forms the core foundation of the World Wide Web.
+        </p>
+        <img id="image3"
+        src="https://www.sitesbay.com/javascript/images/feature-of-javascript.png" height="150">
+      </div>
+      <h2>images</h2>
+      <p>click the button to view image</p>
+        <button onclick="showimage1()">image1</button>
+        <button onclick="showimage2()">image2</button>
+        <button onclick="showimage3()">image3</button>
+        <img id="photo" height="200">
+
+          <script src="script.js"></script>
+  </body>
+</html>
